@@ -4,8 +4,7 @@
 
 class Coche{
 
-private:
-    //Atributos
+private:    //Atributos
     std::string fabricante;
     int cilindraje;
     int potencia;
@@ -49,7 +48,6 @@ public:
         return this->cilindraje;
     }
 
-
 };
 
 
@@ -60,11 +58,18 @@ int main(){
     //segundo Objeto
     Coche CocheMaria;
 
-    CocheJose.Setfabricante("Toyota");
+    /*CocheJose.Setfabricante("Toyota");
     CocheJose.SetCilindriaje(1600);
 
     std::cout << "El fabricante es: " << CocheJose.Getfabricante() << std::endl;
     std::cout << "El Cilindraje es: " << CocheJose.GetCilindriaje() << std::endl;
+    */
+
+    Coche* ptrCocheJose = &CocheJose;
+    Coche* ptrCocheMaria = &CocheMaria;
+
+    ptrCocheJose->SetCilindriaje(1600);
+    std::cout << "El Cilindraje es: " << ptrCocheJose->GetCilindriaje() << std::endl;
 
     return 0;
 }
