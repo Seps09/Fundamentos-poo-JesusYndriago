@@ -4,8 +4,10 @@ class Vehiculo{
 
 private:
     int modelo;
-    
 
+protected:
+    int VelocidadMaxima;
+    
 public:
 
     void setModelo(int modelo){
@@ -15,16 +17,37 @@ public:
     void getModelo(){
         std::cout << "El vehiculo es modelo " << this->modelo << std::endl;
     }
-    
+
+    void setVelocidadMaxim(int velocidadMaxia){
+        this->VelocidadMaxima = velocidadMaxia;
+    }
+
 };
 
+class Moto : public Vehiculo {
+public:
+    void mostrarTipo() {
+        std::cout << "Motocicleta" << std::endl;
+    }
+
+    void mostrarVelocidadMaxima(){
+    }
+
+    void getModelo1(){
+        std::cout << "Modelo: " << this->modelo<<std::endl;
+
+    }
+};
 
 int main(){
 
-    Vehiculo VehiculoJuan;
+    Moto MotoJuan;
 
-    VehiculoJuan.setModelo(2005);
-    VehiculoJuan.getModelo();
+    MotoJuan.setModelo(2005);
+    MotoJuan.getModelo();
+    MotoJuan.mostrarTipo();
+    MotoJuan.setVelocidadMaxim(150);
+    MotoJuan.mostrarVelocidadMaxima();
 
     return 0;
 }
