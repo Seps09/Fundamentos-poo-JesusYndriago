@@ -1,5 +1,13 @@
 #include <iostream>
 
+/**
+ * 
+ * Implementación del Doxygen
+ * @brief Crear clase de tipo Car y subir velocidad
+ * @param speed speed es variable de velocidad
+ * @return Retorna Velocidad + 10.
+ */
+
 class Car{
 
     public:
